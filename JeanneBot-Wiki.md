@@ -6,25 +6,25 @@ This wiki will help you how to set up and use the bot.
 
 >**Setup**
 
->**Fun Commands**
+>[**Fun Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Fun%20Help.md)
 
->**Info Commands**
+>[**Info Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Info%20Help.md)
 
->**Creator Only Commands**
+>[**Creator Only Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Creator%20Only%20Help.md)
 
->**Miscellaneous Commands**
+>[**Miscellaneous Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Misc%20Help.md)
 
->**Moderation Commands**
+>[**Moderation Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Moderation%20Help.md)
 
->**Management Commands**
+>[**Management Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Management%20Help.md)
 
->**Reaction Commands**
+>[**Reaction Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Reaction%20Help.md)
 
->**Image Commands**
+>[**Image Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Image.md)
 
->**NSFW Commands**
+>[**NSFW Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/NSFW%20Help.md)
 
->**Utility Commands**
+>[**Utility Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Utility%20Help.md)
 (for now, there is only one command)
 
 >**FAQ**
