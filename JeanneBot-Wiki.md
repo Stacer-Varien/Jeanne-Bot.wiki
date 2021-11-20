@@ -4,7 +4,7 @@ This wiki will help you how to set up and use the bot.
 
 **Click on one of the modules to get started**
 
->**Setup**
+>[**Setup**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Setup.md)
 
 >[**Fun Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Fun%20Help.md)
 
@@ -27,5 +27,5 @@ This wiki will help you how to set up and use the bot.
 >[**Utility Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Utility%20Help.md)
 (for now, there is only one command)
 
->**FAQ**
+>[**FAQ**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/FAQ%20and%20Updates.md)
 
