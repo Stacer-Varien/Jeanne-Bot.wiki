@@ -22,7 +22,7 @@ This wiki will help you how to set up and use the bot.
 
 >[**Image Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Image.md)
 
->[**NSFW Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/NSFW%20Help.md)
+>[**Hentai Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Hentai%20Help.md)
 
 >[**Utility Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Utility%20Help.md)
 (for now, there is only one command)
