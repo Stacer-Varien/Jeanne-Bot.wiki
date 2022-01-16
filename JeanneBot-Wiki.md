@@ -18,7 +18,7 @@ This wiki will help you how to set up and use the bot.
 
 >[**Management Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Management%20Help.md)
 
->[**Levelling Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Levelling%20help.md)
+>[**Levelling Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Levelling.md)
 
 >[**Reaction Commands**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Reaction%20Help.md)
 
