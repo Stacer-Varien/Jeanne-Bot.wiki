@@ -29,7 +29,6 @@ This wiki will help you how to set up and use the bot.
 >[**Hentai Commands**](https://github.com/Varien-1936/Jeanne-Bot/blob/main/JeanneBot%20Wiki/NSFW%20Help.md)
 
 >[**Utility Commands**](https://github.com/Varien-1936/Jeanne-Bot/blob/main/JeanneBot%20Wiki/Utility%20Help.md)
-(for now, there is only one command)
 
 >[**FAQ and Updates**](https://github.com/ZaneRE544/Jeanne-Bot/blob/main/JeanneBot%20Wiki/FAQ%20and%20Updates.md)
 
